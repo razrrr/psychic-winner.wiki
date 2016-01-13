@@ -1,0 +1,1 @@
+A player is allowed to count how many cards are left in his Deck, but not his Discard pile. A player may not look through his Deck or his Discard pile. A player may look through the Trash pile, and players may count the number of cards left in any pile in the Supply.
