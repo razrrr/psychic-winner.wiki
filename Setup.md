@@ -16,5 +16,5 @@ Setting up Multiplayer
 * Find Port Forwarding Options
 * Create a new Port Forwarding Rule
   * HOST DEVICE, HTTP (Web - Port 80), Forwarding to Port 8081 (user specified)
-  * Give out <Router IP Address>:80/client.html to other users
+  * Give out [Router IP Address]:80/client.html to other users
   * (Router IP Address found on main page) 
